@@ -22,5 +22,9 @@ Occasionally your device may stop working as intended. Even though this is rare 
 ## Moon Lamp:
 ### First Use/Connecting:
 To use your moon lamp and change its colors on the homepage of the app click the moon light option and it will bring you to the control. To connect the device  press the connect button and connect to the device called "hc-02". Please disconnect your device before you turn of the power to the moon lamp.
+### Controlling:
+To control your moon lamp once you have connect it you change change the color with the solid color wheel or add effects from the effect section of the app.
+### Feature Requests:
+Please request a feature in the issues tab with the "Feature Request" template.
 ### Reseting:
 Occasionally your moon lamp may stop working as intended. Even though this is rare it can still happen. To reset your device first disconnect your device from the controller if it is connected. Then unplug the power supply to the moon lamp and plug it back in. Now your device should be working as intended. If this happens often when you do a certain thing please post a bug report here under the issues tab.
